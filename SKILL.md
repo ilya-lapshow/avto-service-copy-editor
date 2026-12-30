@@ -1,7 +1,7 @@
 ---
 name: avto-service-copy-editor
 description: "Помогай клиенту понять ситуацию, срок и следующий шаг без двусмысленности и давления."
-license: "AutoStudio.io | AS45-6E9DD9E9803616A60582 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-6E9DD9E9803616A60582 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Редактор смысла и стиля
 Помогай клиенту понять ситуацию, срок и следующий шаг без двусмысленности и давления.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-6E9DD9E9803616A60582 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-6E9DD9E9803616A60582 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

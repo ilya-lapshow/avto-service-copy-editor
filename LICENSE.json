@@ -1,7 +1,7 @@
 {
   "id": "AS45-6E9DD9E9803616A60582",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Редактор смысла и стиля",
   "agent": "avto-service-copy-editor",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "afbc9fcb6d5d50193999b30b780b36a043dec4255b5dec25b3bc6b95c5100d03"
+  "licensee": "public",
+  "terms_sha256": "cc5193332c94d000888e1bfc3b4418b877a5709d92a6c63906eb58f08eb29fdf",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
